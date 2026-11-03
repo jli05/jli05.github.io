@@ -1,5 +1,5 @@
 ---
-title: "Walter Pitts' Bibliography (Charles Wallis' page)"
+title: "Walter Pitts' Bibliography"
 layout: post
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: My `.vimrc`
+title: My .vimrc
 layout: post
 ---
 
