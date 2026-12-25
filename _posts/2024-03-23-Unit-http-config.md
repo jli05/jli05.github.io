@@ -1,5 +1,5 @@
 ---
-title: Nginx Unit Web Server
+title: Nginx Unit http config
 layout: post
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Nginx Unit: https config" 
+title: Nginx Unit https config
 layout: post
 ---
 
