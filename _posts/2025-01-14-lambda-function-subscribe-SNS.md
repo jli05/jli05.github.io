@@ -1,5 +1,5 @@
 ---
-title: An AWS Lambda function to subscribe to SNS
+title: AWS Lambda function to subscribe to SNS
 layout: post
 ---
 

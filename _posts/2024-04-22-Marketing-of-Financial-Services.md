@@ -1,5 +1,5 @@
 ---
-title: "The marketing of financial services: a book of cases"
+title: The marketing of financial services
 layout: post
 ---
 
